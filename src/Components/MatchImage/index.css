@@ -1,0 +1,9 @@
+.match-image-container {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.match-image {
+  width: 300px;
+  border-radius: 8px;
+}

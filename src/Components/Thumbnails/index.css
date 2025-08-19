@@ -1,0 +1,15 @@
+.thumbnail-item {
+  display: inline-block;
+  margin: 10px;
+}
+
+.thumb-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.thumbnail-img {
+  width: 100px;
+  border-radius: 8px;
+}
